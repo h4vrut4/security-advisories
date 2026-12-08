@@ -1,6 +1,6 @@
 # Security Advisories
 
-Researcher-authored summaries of vulnerabilities I have discovered and responsibly disclosed.
+Researcher-authored summaries of vulnerabilities I have discovered and responsibly disclosed, both independently and through collaborative research.
 
 ## Advisories
 
@@ -11,6 +11,11 @@ Researcher-authored summaries of vulnerabilities I have discovered and responsib
 | [CVE-2026-45706](./CVE-2026-45706.md) | QuickDrop | Missing Authorization on File Deletion | 2.0.0 | [Vendor Advisory](https://github.com/RoastSlav/quickdrop/security/advisories/GHSA-q8mc-vr6g-xjwg) |
 | [CVE-2026-39354](./CVE-2026-39354.md) | Scoold | Arbitrary Question Overwrite | 1.66.2 | [Vendor Advisory](https://github.com/Erudika/scoold/security/advisories/GHSA-768r-cv9p-wrcm) |
 | [CVE-2026-35609](./CVE-2026-35609.md) | QuickDrop | Stored XSS via `folderManifest` | 2.0.0 | [Vendor Advisory](https://github.com/RoastSlav/quickdrop/security/advisories/GHSA-q9xf-5rwh-9hmm) |
+
+## Advisories as Team Allied
+
+| CVE | Project | Vulnerability | Fixed Version | Primary Reference |
+| --- | --- | --- | --- | --- |
 
 ## Disclosure
 
