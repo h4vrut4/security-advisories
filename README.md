@@ -16,6 +16,7 @@ Researcher-authored summaries of vulnerabilities I have discovered and responsib
 
 | CVE | Project | Vulnerability | Fixed Version | Primary Reference |
 | --- | --- | --- | --- | --- |
+| - | Google Chrome | - | - | - |
 
 ## Disclosure
 
